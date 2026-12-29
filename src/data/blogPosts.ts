@@ -11,6 +11,46 @@ export type BlogCardData = {
 /** Single source of truth for blog preview cards — used by the homepage carousel and the /blog index. */
 export const BLOG_POSTS: BlogCardData[] = [
   {
+    id: 'corporate-team-building-ideas-2027',
+    image: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&q=70',
+    title: 'New Year, Stronger Teams: 10 Corporate Team-Building Ideas for 2027',
+    excerpt:
+      'Ten team-building ideas for 2027, from outdoor challenges and cooking contests to desert outings and retreats, plus how to choose the right one for your company.',
+    author: 'Corporate Team',
+    date: 'Dec 29, 2026',
+    category: 'MICE & Events',
+  },
+  {
+    id: 'business-travel-2027-what-companies-should-prepare-for',
+    image: '/corporate-travel-terminal.webp',
+    title: 'Business Travel in 2027: What Companies Should Prepare For',
+    excerpt:
+      'Travel costs, practical policies, AI, employee safety, sustainability and choosing a travel partner: what companies should prepare for in business travel in 2027.',
+    author: 'Corporate Team',
+    date: 'Dec 29, 2026',
+    category: 'Corporate Travel',
+  },
+  {
+    id: 'pluto-travels-boutique-corporate-travel-agency-of-the-year-tdm-awards-2026',
+    image: '/hero-corporate-travel-excellence.webp',
+    title: 'Pluto Travels Named Boutique Corporate Travel Agency of the Year – United Arab Emirates at TDM Travel & Trade Excellence Awards 2026',
+    excerpt:
+      'Pluto Travels has been awarded Boutique Corporate Travel Agency of the Year – United Arab Emirates at the TDM Travel & Trade Excellence Awards 2026, presented by Travel Daily Media.',
+    author: 'Corporate Team',
+    date: 'Dec 29, 2026',
+    category: 'Company News',
+  },
+  {
+    id: '48-hour-escape-make-short-holiday-feel-longer',
+    image: 'https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=800&q=70',
+    title: 'The 48-Hour Escape: How to Make a Short Holiday Feel Longer',
+    excerpt:
+      'How to get the most from a two-day break: choosing the right destination, flights and hotel, planning a relaxed itinerary, and short holiday ideas from Dubai.',
+    author: 'Travel Team',
+    date: 'Dec 29, 2026',
+    category: 'Travel Tips',
+  },
+  {
     id: 'dubai-visa-vs-uae-visa-is-there-a-difference',
     image: '/visa-images/middle-east/uae.webp',
     title: 'Dubai Visa vs UAE Visa: Is There a Difference?',
